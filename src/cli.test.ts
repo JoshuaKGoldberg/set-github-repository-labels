@@ -1,6 +1,6 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
-import { cli } from "./cli.js";
+import { cli } from "./cli.ts";
 
 const mockSetGitHubRepositoryLabels = vi.fn();
 
@@ -36,7 +36,7 @@ function getPrinted(mock: typeof console.error) {
 	return printed;
 }
 
-describe("cli", () => {
+describe(cli, () => {
 	beforeEach(() => {
 		vi.spyOn(console, "error").mockImplementation(() => undefined);
 		vi.spyOn(console, "log").mockImplementation(() => undefined);

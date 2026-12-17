@@ -1,8 +1,8 @@
 import { parseStandardArgv } from "parse-standard-args";
 import { z } from "zod";
 
-import { zLabel } from "./options.js";
-import { setGitHubRepositoryLabels } from "./setGitHubRepositoryLabels.js";
+import { zLabel } from "./options.ts";
+import { setGitHubRepositoryLabels } from "./setGitHubRepositoryLabels.ts";
 
 const options = z.object({
 	auth: z.string().optional().meta({

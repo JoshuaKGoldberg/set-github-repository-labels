@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.2.4](https://github.com/JoshuaKGoldberg/set-github-repository-labels/compare/0.2.3...0.2.4) (2026-11-24)
+
+### Bug Fixes
+
+- bump to create-typescript-app@2.87.18 ([#370](https://github.com/JoshuaKGoldberg/set-github-repository-labels/issues/370)) ([c20f520](https://github.com/JoshuaKGoldberg/set-github-repository-labels/commit/c20f520242603d4b9d23ae8981b2f5bef3317c4a)), closes [#369](https://github.com/JoshuaKGoldberg/set-github-repository-labels/issues/369)
+
 ## [0.2.3](https://github.com/JoshuaKGoldberg/set-github-repository-labels/compare/0.2.2...0.2.3) (2026-09-20)
 
 ### Bug Fixes
@@ -18,13 +24,13 @@
 
 - bump to create-typescript-app@2 with transitions action ([#16](https://github.com/JoshuaKGoldberg/set-github-repository-labels/issues/16)) ([b655dd0](https://github.com/JoshuaKGoldberg/set-github-repository-labels/commit/b655dd0f24dc5cde09401368428e58141a80b14d)), closes [#15](https://github.com/JoshuaKGoldberg/set-github-repository-labels/issues/15)
 
-# [0.2.0](https://github.com/JoshuaKGoldberg/set-github-repository-labels/compare/0.1.0...0.2.0) (2025-03-12)
+## [0.2.0](https://github.com/JoshuaKGoldberg/set-github-repository-labels/compare/0.1.0...0.2.0) (2025-03-12)
 
 ### Features
 
 - extract and export determineLabelChanges function ([ff720a7](https://github.com/JoshuaKGoldberg/set-github-repository-labels/commit/ff720a741d61832489b0a7d5817633b425a42834))
 
-# 0.1.0 (2024-12-16)
+## 0.1.0 (2024-12-16)
 
 ### Features
 
