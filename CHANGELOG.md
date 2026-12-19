@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.3.0](https://github.com/JoshuaKGoldberg/set-github-repository-labels/compare/0.2.4...0.3.0) (2026-12-19)
+
+### Features
+
+- use parse-standard-args for CLI parsing ([#368](https://github.com/JoshuaKGoldberg/set-github-repository-labels/issues/368)) ([2dc4da7](https://github.com/JoshuaKGoldberg/set-github-repository-labels/commit/2dc4da729aaff7f615d730bca932588dddba60d2)), closes [#367](https://github.com/JoshuaKGoldberg/set-github-repository-labels/issues/367)
+
 ## [0.2.4](https://github.com/JoshuaKGoldberg/set-github-repository-labels/compare/0.2.3...0.2.4) (2026-11-24)
 
 ### Bug Fixes
