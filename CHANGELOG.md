@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.3.2](https://github.com/JoshuaKGoldberg/set-github-repository-labels/compare/0.3.1...0.3.2) (2026-12-25)
+
+### Bug Fixes
+
+- **deps:** update dependency parse-standard-args to ^0.7.0 ([#426](https://github.com/JoshuaKGoldberg/set-github-repository-labels/issues/426)) ([f2d6299](https://github.com/JoshuaKGoldberg/set-github-repository-labels/commit/f2d62994db7acd785afe4fb352333547c57d996c))
+
 ## [0.3.1](https://github.com/JoshuaKGoldberg/set-github-repository-labels/compare/0.3.0...0.3.1) (2026-12-25)
 
 ### Bug Fixes
