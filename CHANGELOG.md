@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.3.1](https://github.com/JoshuaKGoldberg/set-github-repository-labels/compare/0.3.0...0.3.1) (2026-12-25)
+
+### Bug Fixes
+
+- **deps:** update dependency throttled-queue to v4 ([#392](https://github.com/JoshuaKGoldberg/set-github-repository-labels/issues/392)) ([89ca0ea](https://github.com/JoshuaKGoldberg/set-github-repository-labels/commit/89ca0ea557b72c2507161de3f0cb63dd29e392b1))
+
 ## [0.3.0](https://github.com/JoshuaKGoldberg/set-github-repository-labels/compare/0.2.4...0.3.0) (2026-12-19)
 
 ### Features
