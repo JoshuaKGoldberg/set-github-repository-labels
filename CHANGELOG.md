@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.4.0](https://github.com/JoshuaKGoldberg/set-github-repository-labels/compare/0.3.2...0.4.0) (2026-12-25)
+
+### Features
+
+- raise the minimum Node.js version to 22.22.2 ([#428](https://github.com/JoshuaKGoldberg/set-github-repository-labels/issues/428)) ([26fbf9d](https://github.com/JoshuaKGoldberg/set-github-repository-labels/commit/26fbf9d3dc0cea7d9c6d47417a1e8d9b6ae9479f)), closes [#427](https://github.com/JoshuaKGoldberg/set-github-repository-labels/issues/427), references [#381](https://github.com/JoshuaKGoldberg/set-github-repository-labels/issues/381)
+
 ## [0.3.2](https://github.com/JoshuaKGoldberg/set-github-repository-labels/compare/0.3.1...0.3.2) (2026-12-25)
 
 ### Bug Fixes
