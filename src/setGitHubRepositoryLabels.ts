@@ -1,12 +1,9 @@
 import { octokitFromAuth } from "octokit-from-auth";
-import throttledQueue from "throttled-queue";
+import { throttledQueue } from "throttled-queue";
 
 import { determineLabelChanges } from "./determineLabelChanges.ts";
 import { defaultOptions } from "./options.ts";
 import { GitHubRepositoryLabelsSettings } from "./types.ts";
-
-// https://github.com/shaunpersad/throttled-queue/issues/21
-type ThrottledQueue = (typeof import("throttled-queue"))["default"];
 
 export async function setGitHubRepositoryLabels({
 	auth,
@@ -28,10 +25,10 @@ export async function setGitHubRepositoryLabels({
 		"GET /repos/{owner}/{repo}/labels",
 		requestData,
 	);
-	const throttle = (throttledQueue as unknown as ThrottledQueue)(
-		bandwidth,
-		1000,
-	);
+	const throttle = throttledQueue({
+		interval: 1000,
+		maxPerInterval: bandwidth,
+	});
 
 	const changes = determineLabelChanges(existingLabels, outcomeLabels);
 
