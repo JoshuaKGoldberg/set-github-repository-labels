@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.4.1](https://github.com/JoshuaKGoldberg/set-github-repository-labels/compare/0.4.0...0.4.1) (2026-12-29)
+
+### Bug Fixes
+
+- **deps:** update dependency octokit-from-auth to ^0.4.0 ([#432](https://github.com/JoshuaKGoldberg/set-github-repository-labels/issues/432)) ([b17725e](https://github.com/JoshuaKGoldberg/set-github-repository-labels/commit/b17725e8636430ee06897262cd5e9c56ce15e71c))
+
 ## [0.4.0](https://github.com/JoshuaKGoldberg/set-github-repository-labels/compare/0.3.2...0.4.0) (2026-12-25)
 
 ### Features
